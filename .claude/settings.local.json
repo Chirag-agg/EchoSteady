@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\\\.[a-zA-Z]{2,}\" . --include=\"*.ts\" --include=\"*.tsx\" --include=\"*.js\" --include=\"*.jsx\" --include=\"*.py\" --include=\"*.md\" --include=\"*.txt\" --include=\"*.json\" --include=\"*.yaml\" --include=\"*.yml\")",
+      "Bash(python -m pytest --version)",
+      "Bash(python -m pytest tests/test_health.py -v)",
+      "Bash(uv sync *)",
+      "Bash(python *)",
+      "Bash(.venv\\\\Scripts\\\\activate)",
+      "Bash(.venv/Scripts/python.exe *)"
+    ]
+  }
+}
